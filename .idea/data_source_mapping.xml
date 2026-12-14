@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/create_db.sql" value="f150b201-8247-421a-826e-a570908a1d12" />
+    <file url="file://$PROJECT_DIR$/create_table.sql" value="f150b201-8247-421a-826e-a570908a1d12" />
+    <file url="file://$PROJECT_DIR$/insert_into.sql" value="f150b201-8247-421a-826e-a570908a1d12" />
+    <file url="file://$PROJECT_DIR$/stored_procedure.sql" value="f150b201-8247-421a-826e-a570908a1d12" />
+    <file url="file://$PROJECT_DIR$/test_stored_procedure.sql" value="f150b201-8247-421a-826e-a570908a1d12" />
+  </component>
+</project>
