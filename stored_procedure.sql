@@ -83,6 +83,14 @@ BEGIN
         p_thong_bao := 'Không tìm thấy khách hàng';
         RETURN;
     END IF;
+
+    -- Kiểm tra giá trị giao dịch
+    IF p_gia_tri_giao_dich <= 0 THEN
+        p_ket_qua := FALSE;
+        p_thong_bao := 'FAIL - Giá trị giao dịch không hợp lệ';
+        RETURN;
+    END IF;
+
     -- Kiểm tra hạn mức
     IF (v_tgd + p_gia_tri_giao_dich) <= v_han_muc THEN
         p_ket_qua := TRUE;

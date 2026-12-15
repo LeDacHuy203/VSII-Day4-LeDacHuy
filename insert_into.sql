@@ -1,6 +1,4 @@
 
-
-
 -- Danh mục hạn mức
 INSERT INTO danh_muc_hmgd (gia_tri, thoi_han)
 VALUES

@@ -1,6 +1,4 @@
 
-
-
 -- 1. Bảng danh mục hạn mức giao dịch
 CREATE TABLE danh_muc_hmgd (
                                id SERIAL PRIMARY KEY,

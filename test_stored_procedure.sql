@@ -7,7 +7,7 @@
 CALL check_thoi_han('CIF001','2026-12-15',NULL,NULL);--PASS (Còn hạn)
 CALL check_thoi_han('CIF001','2027-01-01',NULL,NULL);--FAIL (Hết hạn)
 CALL check_thoi_han('CIF002','2026-06-30',NULL,NULL);--PASS (Còn hạn)
-CALL check_thoi_han('CIF002','2026-07-01',NULL,NULL);--FAIL (Hết hạn)
+CALL check_thoi_han('CIF003','2026-07-01',NULL,NULL);--FAIL (Không tìm thấy khách hàng)
 
 -- 2. Kiểm thử SP2: Check Hạn mức Giao dịch
 CALL check_han_muc('CIF001',20000000,NULL,NULL); --PASS (CIF001: TGD 50M + 20M = 70M < 100M)
